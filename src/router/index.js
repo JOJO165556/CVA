@@ -3,7 +3,7 @@ import Home from '../pages/Home.vue';
 
 const routes = [
   { path: '/', component: Home },
-  { path: '/services', component: () => import('../pages/Services.vue') },
+  //{ path: '/services', component: () => import('../pages/Services.vue') },
 ];
 
 export default createRouter({
