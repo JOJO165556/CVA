@@ -2,8 +2,8 @@ import { createRouter, createWebHistory } from 'vue-router';
 import Home from '../pages/Home.vue';
 
 const routes = [
-  { path: '/', component: Home },
-  //{ path: '/services', component: () => import('../pages/Services.vue') },
+  { path: '/', name: 'home', component: Home },
+  { path: '/:pathMatch(.*)*', redirect: '/' },
 ];
 
 export default createRouter({
