@@ -1,5 +1,36 @@
-# Vue 3 + Vite
+# Centre Vétérinaire d'Adidogomé (CVA)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Site vitrine du **Centre Vétérinaire d'Adidogomé**, clinique vétérinaire située à Lomé (Boulevard du 30 Août, en face de l'antenne TV7).
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Contenu
+
+- Présentation du centre et localisation Google Maps
+- Services : consultations et soins, vaccination et prévention, opérations courantes, autopsie, conseils aux éleveurs et maladies aviaires
+- Aperçu de quelques références produits en WebP (Alfaceryl, NexGard, Ornipural, Pantex, Zerokrim)
+- Accès direct par appel téléphonique (`tel:`) et WhatsApp avec message pré-rempli
+
+## Stack
+
+- Vue 3 + Vite
+- Tailwind CSS v4 (design tokens dans `src/style.css`)
+- Lucide Vue Next
+
+## Développement
+
+```bash
+npm install
+npm run dev
+```
+
+## Build de production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Déploiement
+
+Hébergé sur **Vercel** avec réécriture SPA (`vercel.json`), `public/robots.txt`, `public/sitemap.xml` et balises Open Graph (`public/og-image.jpg`).
+
+> En cas de changement de nom de domaine personnalisé, mettre à jour l'URL dans `index.html`, `public/robots.txt` et `public/sitemap.xml`.
