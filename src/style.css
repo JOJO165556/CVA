@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --color-cva-forest-deep: #0a2217;
   --color-cva-forest: #0d2b1d;
   --color-cva-green: #0f5132;
   --color-cva-primary: #146c43;
@@ -8,10 +9,21 @@
   --color-cva-sage: #e8f3ec;
   --color-cva-cream: #fafaf7;
   --color-cva-sand: #f2efe8;
+  --color-cva-border: #e7e5dc;
+  --color-cva-border-soft: #f0ede5;
+  --color-cva-border-strong: #d8d4c7;
   --color-cva-amber: #d99b26;
+  --color-cva-amber-dark: #b57b14;
   --color-cva-gold: #f4c430;
   --color-cva-ink: #17201b;
+  --color-cva-heading: #10241a;
+  --color-cva-body: #37433d;
   --color-cva-muted: #4a5952;
+  --color-cva-on-dark: #c6d8ce;
+  --color-cva-on-dark-muted: #b8c9bf;
+  --color-cva-whatsapp: #25d366;
+  --color-cva-whatsapp-hover: #1ebe5d;
+  --color-cva-whatsapp-ink: #072613;
 
   --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -33,7 +45,21 @@
   }
 }
 
-/* Custom subtle scrollbar for horizontal filter pills on mobile */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbar for horizontal product carousel on mobile */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
